@@ -1,0 +1,6 @@
+# Core cryptographic library (required to run the CLI and all tests)
+cryptography>=42.0.0
+
+# Optional: only required to regenerate architecture diagrams, benchmark charts, and PDF paper
+matplotlib>=3.8.0
+reportlab>=4.0.0
