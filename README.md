@@ -1,4 +1,4 @@
-# Simple Secure File Sharing System (SFS)
+# VaultShare
 
 **Final Project — Cryptography and Information Security (`MKL1304132`)**  
 Department of Informatics Engineering, Faculty of Engineering, University of Mataram
