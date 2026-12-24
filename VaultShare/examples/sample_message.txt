@@ -1,8 +1,0 @@
-CONFIDENTIAL — PROJECT EXCHANGE SAMPLE
-======================================
-Course      : Cryptography and Information Security (MKL1304132)
-Institution : Department of Informatics Engineering, University of Mataram
-Purpose     : Sample plaintext file for testing AES-256-GCM + RSA-OAEP + RSA-PSS + SHA-256.
-
-This document verifies confidentiality, authenticity, integrity, and replay protection
-in the Simple Secure File Sharing System prototype.
